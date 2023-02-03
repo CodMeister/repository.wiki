@@ -32,3 +32,13 @@ https://git-scm.com/downloads 에 접속하여 깃을 설치한다.﻿
 ![image](https://user-images.githubusercontent.com/115082613/216533660-d2a922c9-1d94-48a9-afb4-04e0d6e5f6f9.png)
 
 설치가 완료되면, 이러한 파일들이 생긴다. 보통 커맨드를 통해서 git을 제어할 때에는 명령 프롬프트, git cmd, git bash 등을 사용하는 것 같다.(나도 잘 모른다)
+
+간단하게 add, commit, push, pull 정도를 다뤄보도록 하자.
+
+명령 프롬프트를 실행한 다음,
+
+![image](https://user-images.githubusercontent.com/115082613/216543747-58b7fddb-26c7-4d45-a650-1d901e70eea9.png)
+
+1 - cd : [사용하고 싶은 경로(폴더)] 를 통해서 경로를 변경하자.
+
+2 - git init 명령어를 통해 깃을 실행하자.
