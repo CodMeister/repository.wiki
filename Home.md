@@ -19,8 +19,10 @@ new branch 클릭
 
 2 - create branch 클릭
 
-![image](https://user-images.githubusercontent.com/115082613/216515724-814a106f-afa2-45fc-85b8-0c0ffd0bdf1a.png)
+![image](https://user-images.githubusercontent.com/115082613/216516711-c32316f3-3ee7-4a27-9d4e-7036a952aad3.png)
 
 branch가 생성된 모습이다.
+
+
 
 ﻿
