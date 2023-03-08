@@ -19,7 +19,8 @@ practice repository 구조도 : 확장자 없는것 = folder / .txt = txt 파일
 여기서 fetch는 pull처럼 현재 폴더에 파일들을 직접 가져오는것이 아니라, 변경 내용들을 기록한 보이지 않는 파일을 가져왔다는 정도로 생각하면 편하다.
 
 3. 나는 practice repository에서 aaa디렉토리 안에 있는 AAA 폴더를 가져오려고 한다... <br>
-이럴 땐 git checkout [git 에서 내가 지정한 원격저장소이름]/[github에서의 branch 이름] -- [branch 내부에서 원하는 파일의 디렉토리 경로] 를 적어주면 된다.
+이럴 땐 git checkout [git 에서 내가 지정한 원격저장소이름]/[github에서의 branch 이름] -- [branch 내부에서 원하는 파일의 디렉토리 경로] 를 적어주면 된다. <br>
+여기서 git checkout은 특정한 branch를 사용하겠다고 명시하는 것이다. 물론, 지금까지 branch를 명시하지 않아도 master 또는 main branch가 default branch로 등록되어 있었기 때문에 사용할 수 있었지만, 특정한 디렉토리만을 사용하기 위해서는 해당 디렉토리가 있는 branch를 명시해야 한다.
 
 ![image](https://user-images.githubusercontent.com/117049994/223723905-10367569-76d4-43e5-9724-144c5196aeff.png)
 
