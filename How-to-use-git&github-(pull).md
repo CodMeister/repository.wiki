@@ -41,6 +41,29 @@ qwe.txt 파일이 있다.
 
 ![image](https://user-images.githubusercontent.com/117049994/223670332-4ae585b6-e3a5-4026-87d1-11bb9639e468.png)
 
-practice 폴더로 이동해서 dir 폴더를 add, commit, push 해보자!
+practice 폴더로 이동해서 dir 폴더를 add, commit, push 해보자! 
+dir 폴더에는 텍스트파일 3개를 등록해놓았다. 각각의 파일명은 qwe.txt , asd.txt, zxc.txt
 
 ![image](https://user-images.githubusercontent.com/117049994/223670628-7795aa88-a6a3-4225-832d-d17d760c3c74.png)
+
+![image](https://user-images.githubusercontent.com/117049994/223671012-706b3404-481f-4a69-8434-66b47f94a4de.png)
+
+github에도 dir폴더가 잘 등록되었다!
+
+![image](https://user-images.githubusercontent.com/117049994/223671279-a7e0ba64-3fc8-49b1-a841-27339b1f731c.png)
+
+내부 파일들도 잘 옮겨진 모습이다. 이제 pullpractice 폴더로 이동해서 dir 폴더를 받아보자!
+
+![image](https://user-images.githubusercontent.com/117049994/223671503-8f97e60d-4123-4389-812a-a77919e7234d.png)
+
+C:\pullpractice : 폴더를 이동하고
+
+git pull origin master : 원격 저장소로부터 파일을 끌어왔다.
+
+![image](https://user-images.githubusercontent.com/117049994/223671658-b01f894b-8446-4d28-91a8-83dc1603130a.png)
+
+pullpractice 폴더에도 dir이 들어온 모습이다...
+
+![image](https://user-images.githubusercontent.com/117049994/223671778-4f106fac-3a5d-48aa-893d-372b38392dad.png)
+
+dir 내부에 있던 파일들도 잘 들어왔다.
