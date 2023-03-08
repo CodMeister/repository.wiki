@@ -1,4 +1,4 @@
-git check out [commit tag] <br>
+git checkout [commit tag] <br>
 commit 한 당시의 상태로 돌아간다
 ​<br><br>
 git checkout master<br>
