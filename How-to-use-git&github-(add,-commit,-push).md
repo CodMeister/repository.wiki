@@ -1,21 +1,21 @@
 
---------------------------------------------------------------------------------------------------
-
 브랜치를 생성했다면 깃과 깃허브를 사용해보자.
 
 https://git-scm.com/downloads 에 접속하여 깃을 설치한다.﻿
 
 ![image](https://user-images.githubusercontent.com/115082613/216533660-d2a922c9-1d94-48a9-afb4-04e0d6e5f6f9.png)
 
-설치가 완료되면, 이러한 파일들이 생긴다. 보통 커맨드를 통해서 git을 제어할 때에는 명령 프롬프트, git cmd, git bash 등을 사용하는 것 같다.(나도 잘 모른다)
+설치가 완료되면, 이러한 파일들이 생긴다. 보통 커맨드를 통해서 git을 제어할 때에는 명령 프롬프트, git cmd, git bash 등을 사용하는 것 같다.
 
-간단하게 add, commit, push, pull 정도를 다뤄보도록 하자.
+나는 거의 명령 프롬프트를 쓴다. (잘 모르니까)
+
+간단하게 add, commit, push 정도를 다뤄보도록 하자.
 
 명령 프롬프트를 실행한 다음,
 
 ![image](https://user-images.githubusercontent.com/115082613/216543747-58b7fddb-26c7-4d45-a650-1d901e70eea9.png)
 
-1 - cd : [사용하고 싶은 경로(폴더)] 를 통해서 경로를 변경하자.
+1 - cd [사용하고 싶은 경로(폴더)] 를 통해서 경로를 변경하자.
 
 2 - git init 명령어를 통해 깃을 실행하자.
 
@@ -25,7 +25,7 @@ dir을 통해 내부 파일을 확인해보면 a, b, commentApp 폴더가 존재
 
 team1 repository 들어와 <> Code를 클릭해보면 Https 링크가 뜬다.
 
-![image](https://user-images.githubusercontent.com/115082613/223023002-799a9c9a-e2c8-46ba-babb-21941ffb56c9.png)
+![image](https://user-images.githubusercontent.com/115082613/223651921-4cf74737-44ef-4e75-9d24-6317862c025c.png)
 
 복사 버튼을 눌러서 링크를 복사한다.
 
@@ -37,7 +37,7 @@ cmd에서 git remote add origin [복사한 링크]
 
 ![image](https://user-images.githubusercontent.com/115082613/223023203-4399e9b8-23e9-48a9-bcfd-2e592d037795.png)
 
-나는 이미 추가를 해놔서 오류가 떴다.
+나는 이미 team_1 repository를 원격저장소로 추가를 해서 오류가 떴다.
 
 프로젝트에 추가하고 싶은 폴더를 
 
