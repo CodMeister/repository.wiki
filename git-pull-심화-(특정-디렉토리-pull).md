@@ -23,7 +23,7 @@ practice repository 구조도 : 확장자 없는것 = folder / .txt = txt 파일
 
 ![image](https://user-images.githubusercontent.com/117049994/223723905-10367569-76d4-43e5-9724-144c5196aeff.png)
 
-나는 항상 원격저장소를 추가할 때, <br> git remote add origin https://github.com/asdqweasdzxc/practice.git <br> 를 하는데, 여기서 origin 이 정해진 이름이 아닌, github 있는 practice repository에게 로컬저장소(git)에서 사용할 새로운 이름을 지어준 것이었다. <br>
+나는 항상 원격저장소를 추가할 때, <br> git remote add origin https://github.com/asdqweasdzxc/practice.git <br> 를 하는데, 여기서 origin 이 정해진 이름이 아닌, github 있는 practice repository에게 로컬저장소(git)에서 사용할 새로운 이름을 지어준 것이었다. 믿지 못하겠으면 원격저장소를 remote add 할 때 origin이 아닌 다른 이름을 적어서 사용해보자 <br>
 git이 한국, github이 미국이라면 미국에서 이름이 'practice'인 사람이 한국에 놀러왔을 때 '김 기원' 이라는 한국식 이름을 새로 지어주는 것과 같다. <br>
 
 ![image](https://user-images.githubusercontent.com/117049994/223727032-761cb987-3910-4c5d-8ec8-1b79e6d4396d.png)
