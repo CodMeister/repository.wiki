@@ -67,3 +67,5 @@ git add [폴더] 해준다. 여기서 [] 안에는 폴더뿐만 아니라 파일
 
 (1조 repository link = https://github.com/asdqweasdzxc/team_1.git)
 
+
+
