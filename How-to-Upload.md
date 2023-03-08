@@ -4,6 +4,11 @@
 
 1 - repository에서 master 또는 main 브랜치를 클릭
 
+보통 새로운 repository를 만들면 기본으로 생성되는 branch는 main인데, git에서는 주 branch를 master로 판단하기 때문에 설정에서 branch 이름을 main에서 master로 바꾸는게 좋다.
+
+![image](https://user-images.githubusercontent.com/115082613/223647138-0c5cca93-4ebb-4607-b97b-d1bd358ace9c.png)
+
+
 2 - 하단의 View all branches 클릭
 
 ![image](https://user-images.githubusercontent.com/115082613/216514786-c56aa28e-2fc2-45c1-8613-ebf04be60900.png)
