@@ -1,6 +1,8 @@
 github에서 pull 하는 방법에 대해서 알아보자.
 
-여기서는 연습용 repository를 사용하겠다.
+여기서는 연습용 repository (practice)를 사용하겠다.
+
+push용 폴더(practice) , pull용 폴더(pullpractice)
 
 ![image](https://user-images.githubusercontent.com/117049994/223667881-b5162f2b-c15c-41d9-8fe8-25290221411d.png)
 
@@ -35,3 +37,10 @@ qwe.txt 파일이 있다.
 
 ![image](https://user-images.githubusercontent.com/117049994/223669576-a2bfac7f-8e16-4f41-9571-89149db4ff19.png)
 
+이번엔 폴더 단위로 push, pull 해보자!
+
+![image](https://user-images.githubusercontent.com/117049994/223670332-4ae585b6-e3a5-4026-87d1-11bb9639e468.png)
+
+practice 폴더로 이동해서 dir 폴더를 add, commit, push 해보자!
+
+![image](https://user-images.githubusercontent.com/117049994/223670628-7795aa88-a6a3-4225-832d-d17d760c3c74.png)
