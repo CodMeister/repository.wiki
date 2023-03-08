@@ -1,7 +1,7 @@
-![image](https://user-images.githubusercontent.com/117049994/223720320-7f18f421-cf4b-4786-95a2-c0cf7bacac9d.png)
 
 ![image](https://user-images.githubusercontent.com/117049994/223721481-e6a3012f-929d-42b3-9c85-599a5a9400b8.png)
 
+![image](https://user-images.githubusercontent.com/117049994/223720320-7f18f421-cf4b-4786-95a2-c0cf7bacac9d.png)
 
 practice repository 구조도 : 확장자 없는것 = folder / .txt = txt 파일
 
