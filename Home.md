@@ -16,4 +16,4 @@ Welcome to the repository wiki!
 깃/깃헙 원격저장소 add, check, remove
 
 6. https://github.com/CodMeister/repository/wiki/git-pull-deepen(specific-directory-pull) <br>
-특정 디렉토리만을 pull 해보자
+깃/깃헙 특정 디렉토리만을 pull 해보자
