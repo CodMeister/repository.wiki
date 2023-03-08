@@ -59,11 +59,13 @@ git add [폴더] 해준다. 여기서 [] 안에는 폴더뿐만 아니라 파일
 
 마지막에 push를 해주면 github에 해당 파일들이 모두 올라간다.
 
-![image](https://user-images.githubusercontent.com/115082613/223023914-40ff3d60-0247-46c4-8034-3dbe782bd227.png)
+명령어 git push origin master, git push [repository 링크] 등을 사용할 수 있다.
 
-깃헙에 업로드를 할 때,
-git push -u origin +master 를 사용하는 이유는 프로젝트 내부에 java 파일 뿐만 아니라 xml, jsp, html, resource 등 다양한 파일들이 섞여 있기 때문에
-강제 업로드를 해야하기 때문이다.
+![image](https://user-images.githubusercontent.com/117049994/223695250-685814b1-e0e7-4f24-bf41-e45cef6a33bf.png)
+
+![image](https://user-images.githubusercontent.com/117049994/223695361-1756ac5e-8382-4119-bedf-91cb1939f36b.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/115082613/223024165-e4ab1202-fd6e-47b7-864e-bdec6c701414.png)
 
