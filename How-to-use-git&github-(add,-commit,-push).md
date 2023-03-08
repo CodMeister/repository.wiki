@@ -39,6 +39,12 @@ cmd에서 git remote add origin [복사한 링크]
 
 나는 이미 team_1 repository를 원격저장소로 추가를 해서 오류가 떴다.
 
+(원격 저장소 등록, 조회, 삭제 )
+
+이미 origin 원격저장소가 있으면 git remote rm origin 명령을 통해 원격저장소를 제거할 수 있다.
+
+
+
 프로젝트에 추가하고 싶은 폴더를 
 
 git add [폴더] 해준다. 여기서 [] 안에는 폴더뿐만 아니라 파일도 가능하다.
