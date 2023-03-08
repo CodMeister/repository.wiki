@@ -30,6 +30,10 @@ git이 한국, github이 미국이라면 미국에서 이름이 'practice'인 �
 
 aaa/AAA를 선택했기 때문에 aaa 폴더가 생성되었다.
 
-![image](https://user-images.githubusercontent.com/117049994/223727178-ef20cda4-4bf3-4001-8eb6-efb4ed06c288.png)
+![image](https://user-images.githubusercontent.com/117049994/223727604-1be442ca-7fb1-4e5a-8ca3-3a31ba963a83.png)
+
 
 하지만 aaa 폴더 내부의 AAA 폴더만을 지정했기 때문에, AAA폴더는 생성되었지만 같은 폴더 내부에 있었던 atext.txt 파일은 생성되지 않았다.
+
+![image](https://user-images.githubusercontent.com/117049994/223727692-eb67d676-a493-4ceb-8326-5d99acba713d.png)
+(github practice repository의 aaa디렉토리 내부 모습 : 정말로 atext.txt가 있었다.)
