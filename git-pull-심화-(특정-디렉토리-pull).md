@@ -12,3 +12,15 @@ practice repository 구조도 : 확장자 없는것 = folder / .txt = txt 파일
 
 ![image](https://user-images.githubusercontent.com/117049994/223721123-10db7d02-449d-4f7c-bdc3-cd541fe35c4c.png)
 
+2. 원격저장소를 추가해준다 (remote add [origin] [https~~repository]). <br> 그리고 fetch 명령을 통해서 원격 저장소의 변경 내용을 가져온다 (git fetch ~~).
+
+![image](https://user-images.githubusercontent.com/117049994/223722227-0231947c-85fa-4807-84b3-b27841629ff6.png)
+
+여기서 fetch는 pull처럼 현재 폴더에 파일들을 직접 가져오는것이 아니라, 변경 내용들을 기록한 보이지 않는 파일을 가져왔다는 정도로 생각하면 편하다.
+
+3. 나는 practice repository에서 aaa디렉토리 안에 있는 AAA 폴더를 가져오려고 한다... <br>
+이럴 땐 git checkout [git 에서 내가 지정한 원격저장소이름]/[github에서의 branch 이름] -- [branch 내부에서 원하는 파일의 디렉토리 경로] 를 적어주면 된다.
+
+![image](https://user-images.githubusercontent.com/117049994/223723905-10367569-76d4-43e5-9724-144c5196aeff.png)
+
+나는 항상 원격저장소를 추가할 때, git remote add origin https://github.com/asdqweasdzxc/practice.git <t> 를 하는데, 여기서 origin이 사실은 로컬 git에서 내가 직접 지정하는
