@@ -33,4 +33,5 @@ qwe.txt 파일이 있다.
 
 폴더에 파일이 추가되었다!
 
-![image](https://user-images.githubusercontent.com/117049994/223669257-d5444dfb-91d5-4833-b864-f43f4d1b25de.png)
+![image](https://user-images.githubusercontent.com/117049994/223669576-a2bfac7f-8e16-4f41-9571-89149db4ff19.png)
+
