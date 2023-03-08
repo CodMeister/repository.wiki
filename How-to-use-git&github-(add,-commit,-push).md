@@ -65,7 +65,5 @@ git add [폴더] 해준다. 여기서 [] 안에는 폴더뿐만 아니라 파일
 
 ![image](https://user-images.githubusercontent.com/117049994/223695361-1756ac5e-8382-4119-bedf-91cb1939f36b.png)
 
-
-
-![image](https://user-images.githubusercontent.com/115082613/223024165-e4ab1202-fd6e-47b7-864e-bdec6c701414.png)
+(1조 repository link = https://github.com/asdqweasdzxc/team_1.git)
 
