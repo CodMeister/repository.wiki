@@ -23,4 +23,4 @@ practice repository 구조도 : 확장자 없는것 = folder / .txt = txt 파일
 
 ![image](https://user-images.githubusercontent.com/117049994/223723905-10367569-76d4-43e5-9724-144c5196aeff.png)
 
-나는 항상 원격저장소를 추가할 때, git remote add origin https://github.com/asdqweasdzxc/practice.git <t> 를 하는데, 여기서 origin이 사실은 로컬 git에서 내가 직접 지정하는
+나는 항상 원격저장소를 추가할 때, <br> git remote add origin https://github.com/asdqweasdzxc/practice.git <br> 를 하는데, 여기서 origin이 사실은 로컬 git에서 내가 직접 지정하는
