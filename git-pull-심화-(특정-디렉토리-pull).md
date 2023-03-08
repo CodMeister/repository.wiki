@@ -5,7 +5,7 @@
 
 practice repository 구조도 : 확장자 없는것 = folder / .txt = txt 파일
 
-![image](https://user-images.githubusercontent.com/117049994/223720701-20cfb612-b3b9-4e96-88ea-8229081aad09.png)
+![image](https://user-images.githubusercontent.com/117049994/223726921-d500722a-dde5-4a81-bcfa-5bf137beba17.png)
 
 1. git pull을 실행할 디렉토리로 이동하고, git을 실행시킨다. 나는 practice 폴더를 사용할 예정이다. 현재 practice 폴더의 원격저장소는 비어있다.
 
@@ -26,3 +26,10 @@ practice repository 구조도 : 확장자 없는것 = folder / .txt = txt 파일
 나는 항상 원격저장소를 추가할 때, <br> git remote add origin https://github.com/asdqweasdzxc/practice.git <br> 를 하는데, 여기서 origin 이 정해진 이름이 아닌, github 있는 practice repository에게 로컬저장소(git)에서 사용할 새로운 이름을 지어준 것이었다. <br>
 git이 한국, github이 미국이라면 미국에서 이름이 'practice'인 사람이 한국에 놀러왔을 때 '김 기원' 이라는 한국식 이름을 새로 지어주는 것과 같다. <br>
 
+![image](https://user-images.githubusercontent.com/117049994/223727032-761cb987-3910-4c5d-8ec8-1b79e6d4396d.png)
+
+aaa/AAA를 선택했기 때문에 aaa 폴더가 생성되었다.
+
+![image](https://user-images.githubusercontent.com/117049994/223727178-ef20cda4-4bf3-4001-8eb6-efb4ed06c288.png)
+
+하지만 aaa 폴더 내부의 AAA 폴더만을 지정했기 때문에, AAA폴더는 생성되었지만 같은 폴더 내부에 있었던 atext.txt 파일은 생성되지 않았다.
