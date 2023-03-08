@@ -39,9 +39,9 @@ cmd에서 git remote add origin [복사한 링크]
 
 나는 이미 team_1 repository를 원격저장소로 추가를 해서 오류가 떴다.
 
-(원격 저장소 등록, 조회, 삭제 )
+(https://github.com/CodMeister/repository/wiki/git-remote-origin-(%EC%9B%90%EA%B2%A9-%EC%A0%80%EC%9E%A5%EC%86%8C-%EB%93%B1%EB%A1%9D,-%EC%A1%B0%ED%9A%8C,-%EC%82%AD%EC%A0%9C-) 원격 저장소 등록, 조회, 삭제 링크 )
 
-이미 origin 원격저장소가 있으면 git remote rm origin 명령을 통해 원격저장소를 제거할 수 있다.
+
 
 
 
