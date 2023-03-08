@@ -1,11 +1,16 @@
 Welcome to the repository wiki!
 
 1. https://github.com/CodMeister/repository/wiki/How-to-create-Branch
+브랜치 만들기
 
 2. https://github.com/CodMeister/repository/wiki/How-to-change-Branch_name
+브랜치 이름 바꾸기 main -> master
 
 3. https://github.com/CodMeister/repository/wiki/How-to-use-git&github-(add,-commit,-push)
+깃/깃헙 add, commit, push
 
 4. https://github.com/CodMeister/repository/wiki/How-to-use-git&github-(pull)
+깃/깃헙 pull
 
 5. https://github.com/CodMeister/repository/wiki/git-remote-origin-(regist,-check,-remove)
+깃/깃헙 원격저장소 add, check, remove
