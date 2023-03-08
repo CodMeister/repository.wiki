@@ -61,7 +61,9 @@ git add [폴더] 해준다. 여기서 [] 안에는 폴더뿐만 아니라 파일
 
 ![image](https://user-images.githubusercontent.com/115082613/223023914-40ff3d60-0247-46c4-8034-3dbe782bd227.png)
 
-git push -u origin +master 를 사용하는 이유는 프로젝트 내부에 java 파일 뿐만 아니라 xml, jsp, html, resource 등 다양한 파일들이 섞여 있기 때문에 강제 업로드를 해야하기 때문이다.
+깃헙에 업로드를 할 때,
+git push -u origin +master 를 사용하는 이유는 프로젝트 내부에 java 파일 뿐만 아니라 xml, jsp, html, resource 등 다양한 파일들이 섞여 있기 때문에
+강제 업로드를 해야하기 때문이다.
 
 ![image](https://user-images.githubusercontent.com/115082613/223024165-e4ab1202-fd6e-47b7-864e-bdec6c701414.png)
 
