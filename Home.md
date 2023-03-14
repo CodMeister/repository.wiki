@@ -17,3 +17,7 @@ Welcome to the repository wiki!
 
 6. https://github.com/CodMeister/repository/wiki/git-pull-deepen(specific-directory-pull) <br>
 깃/깃헙 특정 디렉토리만을 pull 해보자
+
+7. https://github.com/CodMeister/repository/wiki/git-stash-(git-pull-error) <br>
+git stash에 대해 알아보자 (git pull error)
+
