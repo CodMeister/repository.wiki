@@ -21,5 +21,5 @@ Welcome to the repository wiki!
 7. https://github.com/CodMeister/repository/wiki/git-stash-(git-pull-error) <br>
 git stash에 대해 알아보자 (git pull error)
 
-8. https://github.com/CodMeister/repository/wiki/remove-'.git'-file
+8. https://github.com/CodMeister/repository/wiki/remove-'.git'-file <br>
 .git 파일을 제거해보자! (해당 폴더를 버전관리 대상에서 제외)
