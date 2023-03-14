@@ -4,7 +4,7 @@
 
 ![image](https://user-images.githubusercontent.com/117049994/224897670-e3d3bb46-6051-4118-ba20-41c53fdd4e13.png)
 
-c 드라이브에 있는 js 폴더로 이동해보겠다.
+c 드라이브에 있는 js 폴더로 이동해보겠다. git bash 에서는 경로를 붙여넣을 때, Ctrl+V 가 아닌 Shift+Insert를 사용한다.
 
 ![image](https://user-images.githubusercontent.com/117049994/224897769-87cfc8d9-34af-4927-a67b-f15a3bef3ed6.png)
 
